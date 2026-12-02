@@ -62,6 +62,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/DeveshPatill/my_DSA_leetcode_150/tree/master/0048-rotate-image) |
 | [0273-integer-to-english-words](https://github.com/DeveshPatill/my_DSA_leetcode_150/tree/master/0273-integer-to-english-words) |
+| [1432-max-difference-you-can-get-from-changing-an-integer](https://github.com/DeveshPatill/my_DSA_leetcode_150/tree/master/1432-max-difference-you-can-get-from-changing-an-integer) |
 ## Matrix
 |  |
 | ------- |
@@ -69,6 +70,7 @@
 ## Greedy
 |  |
 | ------- |
+| [1432-max-difference-you-can-get-from-changing-an-integer](https://github.com/DeveshPatill/my_DSA_leetcode_150/tree/master/1432-max-difference-you-can-get-from-changing-an-integer) |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/DeveshPatill/my_DSA_leetcode_150/tree/master/3434-maximum-frequency-after-subarray-operation) |
 ## Enumeration
 |  |
